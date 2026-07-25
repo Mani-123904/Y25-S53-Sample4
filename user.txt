@@ -1,9 +1,0 @@
-<html>
-<head>
-<tittle>
- User page
-</head>
-<body>
-<h1>Welcome to User Dashboard</h1>
-</body>
-</html>
