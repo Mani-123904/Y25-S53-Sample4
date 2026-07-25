@@ -1,0 +1,9 @@
+<html>
+<head>
+<tittle>
+manger page
+</head>
+<body>
+<h1>Welcome to manger Dashboard</h1>
+</body>
+</html>
